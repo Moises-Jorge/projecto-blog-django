@@ -1,0 +1,4 @@
+asgiref==3.14.0
+Django>=6.1.4,<6.2
+sqlparse==0.6.1
+psycopg2-binary>=2.9.6,<2.10
