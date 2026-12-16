@@ -1,0 +1,9 @@
+repos:
+    - repo: local
+      hooks:
+        - id: requirements
+          name: requirements
+          entry: bash -c '.venv/bin/pip freeze > django_app/requirements.txt && git add django_app/requirements.txt'
+          language: system
+          pass_filenames: false
+          stages: [pre-commit]
