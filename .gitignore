@@ -1,0 +1,7 @@
+.vscode
+.venv
+/data/
+
+# Django
+__pycache__
+db.sqlite3
