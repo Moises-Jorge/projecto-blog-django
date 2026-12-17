@@ -1,4 +1,4 @@
-FROM python:3.11.3-alpine3.18
+FROM python:3.12-alpine
 LABEL mantainer="moisesjorge30@gmail.com"
 
 # Essa variavel de ambiente eh usada para controlar se o python deve gravar arquivos de bytecode (.pyc) no disco. 1 = Nao, 0 = Sim
